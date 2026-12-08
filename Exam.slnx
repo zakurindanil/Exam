@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Common/Common.csproj" />
+  <Project Path="Parser1/Parser1.csproj" />
+  <Project Path="Terminal/Terminal.csproj" />
+</Solution>
